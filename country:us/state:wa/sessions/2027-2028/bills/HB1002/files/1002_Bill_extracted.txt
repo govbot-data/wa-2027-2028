@@ -1,0 +1,10 @@
+Title: house bill 1002
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+house bill 1002H-0032.1HOUSE BILL 1002State of Washington70th Legislature2027 Regular SessionByRepresentative WalshPrefiled 12/07/26.AN ACT Relating to directing revenues from fees, charges, or taxes assessed on motor vehicles based on miles traveled on the highways to be used for highway purposes in accordance with the state Constitution; adding a new section to chapter 46.08 RCW; and adding a new section to chapter 46.17 RCW.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:NEW SECTION.  Sec. 1. A new section is added to chapter 46.08 RCW to read as follows:Revenue collected as a charge, fee, or tax based on the miles a motor vehicle travels on the highways shall be paid into the state treasury and placed in a special fund to be used exclusively for highway purposes, and may only be used for highway purposes permitted in Article II, section 40 of the state Constitution.NEW SECTION.  Sec. 2. A new section is added to chapter 46.17 RCW to read as follows:Revenue collected as a charge, fee, or tax based on the miles a motor vehicle travels on the highways shall be paid into the state treasury and placed in a special fund to be used exclusively for highway purposes, and may only be used for highway purposes permitted in Article II, section 40 of the state Constitution.--- END ---
