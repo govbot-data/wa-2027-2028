@@ -1,0 +1,10 @@
+Title: senate bill 5167
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+senate bill 5167S-0447.1SENATE BILL 5167State of Washington70th Legislature2027 Regular SessionBySenators Ryu and DozierPrefiled 12/30/26.AN ACT Relating to VIP airport lounge liquor licenses; and amending RCW 66.24.610.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:Sec. 1. RCW 66.24.610 and 2025 c 343 s 46 are each amended to read as follows:There shall be a license to allow a VIP airport lounge operator to sell or otherwise provide spirits, wine, and beer solely for consumption on the premises of a VIP airport lounge. The license described in this section allows the VIP airport lounge operator to purchase spirits ((from the board, and to purchase)), beer, and wine at retail outlets, or from the manufacturer or a distributor. ((No))A licensee may serve liquor from a bar where patrons may sit to be served, ((but may only serve liquor from a service bar, as approved by the board))provided that no person under 21 years of age may sit at the bar and the bar is separated from the main dining area. The annual fee for this license shall be $2,500.--- END ---
