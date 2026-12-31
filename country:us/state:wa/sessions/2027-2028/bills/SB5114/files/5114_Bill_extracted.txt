@@ -1,0 +1,10 @@
+Title: senate bill 5114
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+senate bill 5114S-0303.1SENATE BILL 5114State of Washington70th Legislature2027 Regular SessionBySenators Trudeau and NoblesPrefiled 12/16/26.AN ACT Relating to the regulation of single-user cold plunges; and amending RCW 70.90.250.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:Sec. 1. RCW 70.90.250 and 2017 c 102 s 2 are each amended to read as follows:(1) This chapter applies to all water recreation facilities regardless of whether ownership is public or private and regardless of whether the intended use is commercial or private, except that this chapter shall not apply to:(((1)))(a) Any water recreation facility for the sole use of residents and invited guests at a single-family dwelling;(((2)))(b) Therapeutic water facilities operated exclusively for physical therapy;(((3)))(c) Steam baths and saunas; ((and(4)))(d) Inflatable equipment operated at a temporary event, including inflatable water slides, that do not allow water to pool more than six inches and do not recirculate water; and(e) Single-user or semi-public cold plunges.(2) For the purposes of this section, "single-user or semi-public cold plunges" means a tub or tank that:(a) Is used by the general public, one bather at a time, regardless of whether there is a charge or payment for use;(b) Contains chilled water, no more than 180 gallons in volume, that is maintained at a temperature lower than 60 degrees Fahrenheit and at a depth that allows the bather to maintain the bather's head above the water while in a seated position; and(c) Continuously filters and sanitizes the chilled water.--- END ---
