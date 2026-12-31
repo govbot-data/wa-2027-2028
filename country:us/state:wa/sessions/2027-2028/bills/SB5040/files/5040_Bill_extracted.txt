@@ -1,0 +1,10 @@
+Title: senate bill 5040
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+senate bill 5040S-0237.1SENATE BILL 5040State of Washington70th Legislature2027 Regular SessionBySenator FortunatoPrefiled 12/08/26.AN ACT Relating to the designation of the state sandstone; and adding a new section to chapter 1.20 RCW.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:NEW SECTION.  Sec. 1. A new section is added to chapter 1.20 RCW to read as follows:The Wilkeson sandstone is hereby designated as the official sandstone of the state of Washington. --- END ---
