@@ -1,0 +1,10 @@
+Title: house bill 1032
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+house bill 1032H-0090.1HOUSE BILL 1032State of Washington70th Legislature2027 Regular SessionByRepresentatives Zahn and LeavittPrefiled 12/09/26.AN ACT Relating to continuing professional development requirements for engineers; and amending RCW 18.43.080.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:Sec. 1. RCW 18.43.080 and 2026 c 134 s 9 are each amended to read as follows:(1) Certificates of registration and certificates of authorization issued under this chapter are valid for a period of time as determined by the board. It shall be the duty of the board to notify every person, firm, or corporation registered under this chapter of the date of the expiration of the certificate and the amount of the renewal fee. If a completed application for renewal has not been received by the board by the date of expiration, postmarked before the date of expiration if mailed or transacted online before the date of expiration, the license is invalid.(2) The board may not renew a certificate of registration for a professional land surveyor unless the registrant verifies to the board that the registrant has completed the required hours of continuing professional development.(3) Beginning July 1, 2030, the board may not renew a certificate of registration for a professional engineer unless the registrant verifies to the board that the registrant has completed the required hours of continuing professional development. By July 1, 2029, the board shall adopt rules governing continuing professional development for professional engineers.--- END ---
