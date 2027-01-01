@@ -340,6 +340,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Doglio\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kritzer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kritzer\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

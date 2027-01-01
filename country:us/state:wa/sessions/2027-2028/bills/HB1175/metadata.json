@@ -44,6 +44,30 @@
       "primary": false,
       "person_id": "~{\"name\": \"Taylor\"}",
       "organization_id": null
+    },
+    {
+      "name": "Forsythe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Forsythe\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scott, J.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott, J.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tewolde",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tewolde\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

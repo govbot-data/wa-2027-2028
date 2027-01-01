@@ -76,6 +76,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Forsythe\"}",
       "organization_id": null
+    },
+    {
+      "name": "Dimas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dimas\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

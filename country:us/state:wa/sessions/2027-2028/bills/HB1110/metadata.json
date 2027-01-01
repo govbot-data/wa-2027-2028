@@ -60,6 +60,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Ewing\"}",
       "organization_id": null
+    },
+    {
+      "name": "Connors",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Connors\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

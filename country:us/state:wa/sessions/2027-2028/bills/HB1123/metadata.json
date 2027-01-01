@@ -44,6 +44,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Salahuddin\"}",
       "organization_id": null
+    },
+    {
+      "name": "Simmons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Simmons\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Forsythe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Forsythe\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

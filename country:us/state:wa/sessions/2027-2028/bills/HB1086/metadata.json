@@ -44,6 +44,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Leavitt\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rule",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rule\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

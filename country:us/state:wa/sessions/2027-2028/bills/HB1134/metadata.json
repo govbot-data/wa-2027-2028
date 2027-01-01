@@ -52,6 +52,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Berry\"}",
       "organization_id": null
+    },
+    {
+      "name": "Duerr",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Duerr\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

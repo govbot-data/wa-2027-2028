@@ -44,6 +44,30 @@
       "primary": false,
       "person_id": "~{\"name\": \"Parshley\"}",
       "organization_id": null
+    },
+    {
+      "name": "Knott",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Knott\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Leavitt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Leavitt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tewolde",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tewolde\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

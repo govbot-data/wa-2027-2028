@@ -44,6 +44,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Ewing\"}",
       "organization_id": null
+    },
+    {
+      "name": "Leavitt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Leavitt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Forsythe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Forsythe\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

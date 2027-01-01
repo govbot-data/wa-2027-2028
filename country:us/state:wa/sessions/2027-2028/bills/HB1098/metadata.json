@@ -60,6 +60,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Forsythe\"}",
       "organization_id": null
+    },
+    {
+      "name": "Simmons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Simmons\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Strickling",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Strickling\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

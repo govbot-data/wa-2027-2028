@@ -36,6 +36,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Walsh\"}",
       "organization_id": null
+    },
+    {
+      "name": "Chase",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chase\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
