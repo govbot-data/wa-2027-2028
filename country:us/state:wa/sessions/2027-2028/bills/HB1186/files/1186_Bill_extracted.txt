@@ -1,0 +1,10 @@
+Title: house bill 1186
+Official Title: 
+Source: versions - Bill
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+house bill 1186H-0388.1HOUSE BILL 1186State of Washington70th Legislature2027 Regular SessionByRepresentative PennerPrefiled 12/31/26.AN ACT Relating to establishing a traffic infraction for knowingly or recklessly blowing thick diesel smoke near other people or vehicles on the road; adding a new section to chapter 46.61 RCW; and prescribing penalties.BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF WASHINGTON:NEW SECTION.  Sec. 1. A new section is added to chapter 46.61 RCW to read as follows:(1) No person may knowingly or recklessly discharge two or more continuous seconds of visible diesel smoke from a vehicle on a roadway, including by revving the engine or brake boosting, within 100 feet of another occupied vehicle, bicycle, or pedestrian on a roadway or adjacent sidewalk. A person found to have committed an infraction under this section is subject to a $500 monetary penalty.(2) This section does not apply to:(a) Commercial vehicles over 14,000 pounds;(b) Loaded farm vehicles or farm tractors that are operating on a climb with a grade of three percent or more; or(c) Vehicles that are within 30 seconds of starting the engine.(3)(a) An infraction issued under this section must be based on observed or recorded diesel smoke.(b) An infraction under this section may not be based on, or supported by, under-hood, emissions equipment, or vehicle computer inspections, and nothing in this section is considered to authorize an inspection of such equipment.(4) For the purposes of this section, "diesel smoke" means soot, smoke, or other particulate emissions emitted by a diesel engine in sufficient quantities that it obstructs or obscures visibility for other vehicles, bicyclists, or pedestrians on the roadway or adjacent sidewalk.--- END ---
